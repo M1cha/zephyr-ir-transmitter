@@ -1,0 +1,1 @@
+add_subdirectory_ifdef(CONFIG_USBD_IRTOY_CLASS irtoy)

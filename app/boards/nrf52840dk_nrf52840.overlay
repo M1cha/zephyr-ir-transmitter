@@ -1,0 +1,16 @@
+/ {
+	zephyr,user {
+		ir-rx-gpios = <&gpio0 2 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+		ir-rx-timer = <&timer0>;
+	};
+};
+
+&timer0 {
+	status = "disabled";
+};
+
+&zephyr_udc0 {
+	irtoy {
+		compatible = "zephyr,irtoy";
+	};
+};

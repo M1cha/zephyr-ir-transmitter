@@ -1,0 +1,15 @@
+config USBD_IRTOY_CLASS
+	bool "USB Infrared Toy implementation"
+	depends on DT_HAS_ZEPHYR_IRTOY_ENABLED
+	default y
+	help
+	  USB device Infrared Toy class implementation.
+
+if USBD_IRTOY_CLASS
+
+module = USBD_IRTOY
+module-str = usbd irtoy
+default-count = 1
+source "subsys/logging/Kconfig.template.log_config"
+
+endif
